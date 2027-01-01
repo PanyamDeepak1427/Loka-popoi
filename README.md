@@ -1,4 +1,4 @@
-# 🪡 Stitch AI Builder
+# 🪡 Popoi AI Builder
 
 > AI-powered app prototyping and UI generation — like Google Stitch.
 > Powered by **Groq AI** (free, no credit card needed).
