@@ -1,0 +1,33 @@
+:root {
+  --popoi-primary: #7c3aed;
+  --popoi-primary-hover: #6d28d9;
+  --popoi-secondary: #0ea5e9;
+  --popoi-bg: #09090b;
+  --popoi-surface: #111116;
+  --popoi-surface-elevated: #181820;
+  --popoi-text: #f8fafc;
+  --popoi-text-secondary: #cbd5e1;
+  --popoi-text-muted: #71717a;
+  --popoi-border: #27272f;
+  --popoi-header-height: 60px;
+  --popoi-sidebar-width: 240px;
+  --popoi-content-padding: 24px;
+  --popoi-radius-md: 8px;
+  --popoi-radius-lg: 12px;
+  --popoi-font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--popoi-bg);
+  color: var(--popoi-text);
+  font-family: var(--popoi-font-family);
+}

@@ -1,0 +1,41 @@
+appId: in.loka-ai.popoi
+productName: POPOI
+copyright: Copyright © 2026 Loka Global IT Solutions
+directories:
+  output: dist-installer
+files:
+  - dist-electron/**/*
+  - package.json
+  - "!**/*.map"
+  - "!**/.env*"
+  - "!**/.popoi-*.json"
+extraResources:
+  - from: .next/standalone
+    to: standalone
+    filter:
+      - "**/*"
+      - "!**/.env*"
+      - "!**/.popoi-*.json"
+  - from: .next/static
+    to: standalone/.next/static
+  - from: public
+    to: standalone/public
+    filter:
+      - "**/*"
+      - "!uploads/**/*"
+protocols:
+  - name: POPOI Auth Protocol
+    schemes:
+      - popoi
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: public/icon.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  installerIcon: public/icon.ico
+  uninstallerIcon: public/icon.ico
+  artifactName: POPOI-Setup-${version}.exe

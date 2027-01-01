@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "noEmit": false,
+    "outDir": ".tmp-test",
+    "isolatedModules": false
+  },
+  "include": ["tests/prd-pipeline.test.ts", "tests/website-cloner.test.ts", "src/services/**/*.ts", "src/lib/providers.ts", "src/lib/modelIntelligence.ts"]
+}

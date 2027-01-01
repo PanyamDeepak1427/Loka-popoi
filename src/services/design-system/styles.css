@@ -1,0 +1,103 @@
+.popoi-shell {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--popoi-bg);
+  color: var(--popoi-text);
+  font-family: var(--popoi-font-family);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.popoi-shell-auth {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--popoi-bg);
+  color: var(--popoi-text);
+  font-family: var(--popoi-font-family);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.popoi-header {
+  height: var(--popoi-header-height);
+  padding: 0 var(--popoi-content-padding);
+  background: var(--popoi-surface);
+  border-bottom: 1px solid var(--popoi-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.popoi-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.popoi-sidebar {
+  width: var(--popoi-sidebar-width);
+  background: var(--popoi-surface);
+  border-right: 1px solid var(--popoi-border);
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.popoi-nav-btn {
+  width: 100%;
+  text-align: left;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: var(--popoi-radius-md);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--popoi-text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.popoi-nav-btn.is-active {
+  border-color: var(--popoi-primary);
+  background: rgba(124, 58, 237, 0.16);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.popoi-main {
+  flex: 1;
+  padding: var(--popoi-content-padding);
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.popoi-card {
+  background: var(--popoi-surface);
+  border: 1px solid var(--popoi-border);
+  border-radius: var(--popoi-radius-lg);
+  padding: 20px;
+}
+
+.popoi-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid var(--popoi-border);
+  background: var(--popoi-surface-elevated);
+  color: var(--popoi-text-secondary);
+}
