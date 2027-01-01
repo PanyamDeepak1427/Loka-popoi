@@ -14,7 +14,7 @@
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate deploy",
     "electron:compile": "tsc -p electron/tsconfig.json",
-    "electron:build:win": "npm run build && npm run electron:compile && electron-builder --win --x64 --config electron-builder.yml"
+    "electron:build:win": "npm run build && npm run electron:compile && electron-builder --win --x64 --config electron-builder.yml --publish never"
   },
   "dependencies": {
     "@monaco-editor/react": "^4.6.0",
