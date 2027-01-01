@@ -1,7 +1,9 @@
-
 name: POPOI Windows Installer
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -24,13 +26,21 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build POPOI installer
-        run: npm run electron:build:win
+      - name: Build Next.js app
+        run: npm run build
+
+      - name: Compile Electron main process
+        run: npm run electron:compile
+
+      - name: Package POPOI Windows installer
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
+        run: npx electron-builder --win --x64 --config electron-builder.yml
 
       - name: Upload Windows installer
         uses: actions/upload-artifact@v4
         with:
           name: POPOI-Windows-Installer
-          path: dist/*.exe
+          path: dist-installer/*.exe
           if-no-files-found: error
           retention-days: 30
